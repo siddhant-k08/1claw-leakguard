@@ -1,0 +1,30 @@
+{
+  "name": "1claw-leakguard",
+  "version": "1.0.0",
+  "description": "Last-line LLM output redaction guard backed by salted SHA-256 hashes of 1Claw vault secrets.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "leakguard": "./bin/leakguard.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node demo.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "1claw",
+    "ai-agents",
+    "secrets-management",
+    "security",
+    "leakguard",
+    "redaction",
+    "dlp"
+  ],
+  "license": "MIT"
+}
