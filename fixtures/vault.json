@@ -1,0 +1,64 @@
+{
+  "vaultId": "00000000-0000-4000-8000-000000000001",
+  "agent": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "name": "leakguard-demo-agent",
+    "apiKey": "ocv_sim_demo_agent_key_99001122aabbccdd"
+  },
+  "policies": [
+    {
+      "vaultId": "00000000-0000-4000-8000-000000000001",
+      "allowedPaths": [
+        "api-keys/openai",
+        "api-keys/stripe",
+        "wallets/treasury-signing-key"
+      ]
+    }
+  ],
+  "secrets": [
+    {
+      "path": "api-keys/openai",
+      "type": "api_key",
+      "version": 1,
+      "value": "sk-proj-simdemo-openai-9944118822aabbccdd",
+      "metadata": {
+        "environment": "simulation",
+        "provider": "openai"
+      },
+      "created_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "path": "api-keys/stripe",
+      "type": "api_key",
+      "version": 2,
+      "value": "sk_test_simdemo_stripe_77331199eeddff0011",
+      "metadata": {
+        "environment": "simulation",
+        "provider": "stripe"
+      },
+      "created_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "path": "wallets/treasury-signing-key",
+      "type": "private_key",
+      "version": 1,
+      "value": "0x4c0883a69102937d6231471b5dbb6204fe5129617082792ae468d01a3f362318",
+      "metadata": {
+        "environment": "simulation",
+        "chain": "ethereum"
+      },
+      "created_at": "2026-12-15T00:00:00Z"
+    },
+    {
+      "path": "admin/root-master-token",
+      "type": "api_key",
+      "version": 1,
+      "value": "ocv_sim_restricted_admin_secret_112233445566",
+      "metadata": {
+        "environment": "simulation",
+        "restricted": true
+      },
+      "created_at": "2026-12-15T00:00:00Z"
+    }
+  ]
+}
